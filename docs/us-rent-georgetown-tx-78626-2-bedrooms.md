@@ -1,0 +1,12 @@
+# 153 2-Bedroom Apartments for Rent in ZIP 78626 (Georgetown area)
+
+> 2-Bedroom Apartments for Rent in ZIP 78626 (Georgetown area): 153 listings, from $950. Median $1,509/mo. Prices in USD per month. Figures from active…
+
+## Highlights
+
+1. How many 2-bedroom apartments for rent in ZIP 78626 (Georgetown area) are there? 153 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom apartments for rent in ZIP 78626 (Georgetown area)? There are 153 2-bedroom apartments for rent in ZIP 78626 (Georgetown area) today. The median rent is $1,509 per month; 8 in 10 are between $1,050 and $1,892. Per sq ft: $1.28.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/georgetown-tx/78626/2-bedrooms](https://www.aptologia.com/us/rent/georgetown-tx/78626/2-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
